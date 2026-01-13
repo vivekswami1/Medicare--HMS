@@ -1,0 +1,5 @@
+2025-12-07 08:20:52 WARN  HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=6h36m24s137ms300µs100ns).
+2025-12-07 11:36:50 WARN  HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3h16m7s71ms284µs900ns).
+2025-12-07 21:41:53 INFO  LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-07 21:41:53 INFO  HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-12-07 21:41:53 INFO  HikariDataSource - HikariPool-1 - Shutdown completed.
